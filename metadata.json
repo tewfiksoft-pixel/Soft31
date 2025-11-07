@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Tewfik Soft DRH",
+  "description": "An application for the Human Resources Department to manage employee contracts, including tracking, alerts for expirations, automatic archiving, and bulk import/export from Excel.",
+  "requestFramePermissions": []
+}
